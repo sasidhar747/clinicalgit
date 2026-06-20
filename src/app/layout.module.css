@@ -1,0 +1,24 @@
+.appContainer {
+  display: flex;
+  min-height: 100vh;
+}
+
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0; /* Prevents overflow issues */
+  padding-right: 1rem;
+}
+
+.pageContainer {
+  flex: 1;
+  border-radius: var(--radius-xl);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  margin-right: 1rem;
+  overflow-y: auto;
+  height: calc(100vh - 2rem - 80px - 1.5rem); /* height - margins - header - spacing */
+}
